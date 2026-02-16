@@ -16,7 +16,7 @@ checkstyle = "10.20.2"
 errorprone-core = "2.36.0"
 
 # Testing
-junit = "5.11.3"
+junit = "6.0.3"
 assertj = "3.27.6"
 mockito = "5.20.0"
 archunit = "1.4.1"
